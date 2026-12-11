@@ -1,0 +1,8 @@
+networkx>=3
+numpy>=1.26
+osmium>=4
+pandas>=2
+pyogrio>=0.10
+pyproj>=3.6
+shapely>=2.1
+xlrd>=2
